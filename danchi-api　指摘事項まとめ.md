@@ -19,6 +19,7 @@ responseBuilder.ts　みたいなちょこちょこキャメルケースで命�
     - Controller : 必要なデータを返してくれるサービスを呼ぶ(localでの検証時は直接叩く)
     - Service : DBなどの外部コンポーネントを呼ぶ 
 - レイヤーパッケージが必ずしも正解ではないので混乱しそうならフラットパッケージでも良いと思った
+    - [Springだけど参考](https://github.com/dev-fjk/employee-count-batch/tree/master/src/main/java/batch/count/employee)
 ````
 controller
 service
