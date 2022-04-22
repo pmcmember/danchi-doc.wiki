@@ -115,6 +115,7 @@ develop という命名でいいんじゃないかなあと・・・
 
 採用するgit flowにもよるんだけど
 ・developは作業用ブランチにしない
+・developブランチに向けてtaskブランチやfeatureブランチからPRを出す
 ・まとめてリリースしないといけない内容をdevelopブランチにまとめる　が一般的かなと・・・
 
 参考: https://atmarkit.itmedia.co.jp/ait/articles/1708/01/news015.html
