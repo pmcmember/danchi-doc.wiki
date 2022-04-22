@@ -84,7 +84,7 @@ repositoies -> repository
 
 ## エラーハンドリング回りについて
 ちょっとエラー周りをどう処理しているのかが読み取れず・・・
-例えば　lambdaAuthorizerHandler.ts クラスでJWTがなかった場合の以下のエラーが発生した場合 httpのステータスコードは何で返るかな？
+例えば　lambdaAuthorizerHandler.ts クラスでJWTがなかった場合(! tokenの分岐に入る場合) httpのステータスコードは何で返るかな？
 L42~
 ````
     try {
