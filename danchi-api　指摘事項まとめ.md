@@ -1,6 +1,7 @@
 ## 全般
 - 全体的にメソッドの説明(javadoc的なの)が欲しいっす！　
 - なんか共通したフォーマッター入れても良いかも・・？
+   - lint,prettier あたり？
 - 変数名が分かりづらい
 ````
 例えばkickRequestToMicroCMS.ts の以下の変数とか
@@ -28,6 +29,21 @@ interfaces
 entity(model系のクラスを入れる)
 
 みたいな
+````
+
+- 三項演算子の書き方
+````
+下の書き方の方が見やすいかなと思うんだけどどうだろう・・？
+前)
+const result = id ?
+   await repository.fetch(event.pathParameters?.id || "")
+:
+ await repository.fetchList(event.queryStringParameters || {})
+
+修正後)
+const result = id 
+    ? await repository.fetch(event.pathParameters?.id || "")
+    : await repository.fetchList(event.queryStringParameters || {})
 ````
 
 
@@ -87,3 +103,12 @@ L42~
         response = authorizerResponseBuilder(event, "Deny");
     }
 ````
+
+## まとめ
+node.js全然分からんけどざっくり見た感じの問題点は以下かな？
+- 複数人で開発した際に死ぬ造りであること
+- 全般的にプログラムの流れが分かりづらいこと
+- HTTPステータスコード周り(何でもかんでも400とか500で返してないか？)
+
+造りに一貫性と方向性を持たせる意味でも何かしらフレームワーク採用しても良いんじゃないかなあとは思った。
+
