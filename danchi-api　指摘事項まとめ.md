@@ -105,6 +105,8 @@ L42~
         console.error(e);
         response = authorizerResponseBuilder(event, "Deny");
     }
+
+※ もし500エラーとして返るならかなり問題あり。 サーバーじゃなくてリクエスト側のエラーなので・・・
 ````
 
 ## まとめ
