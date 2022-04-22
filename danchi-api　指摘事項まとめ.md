@@ -97,9 +97,7 @@ L42~
         
         // Authorizationヘッダーから取っている関係でbearer文字列があるため除去する
         const tokenValue = token.replace(/^([b,B]earer|[b,B]asic) /, "")
-        
         const effect = tokenValue === process.env.AUTHORIZATION_KEY? "Allow": "Deny";
-
         response = authorizerResponseBuilder(event, effect);
     } catch(e) {
         console.error(e);
